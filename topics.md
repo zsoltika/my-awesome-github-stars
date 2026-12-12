@@ -166,6 +166,7 @@
 - [malware](#malware)
 - [markdown](#markdown)
 - [mastodon](#mastodon)
+- [maven](#maven)
 - [mcp](#mcp)
 - [mcp-server](#mcp-server)
 - [microservices](#microservices)
@@ -2516,6 +2517,10 @@
 - [mastotron/mastotron](https://github.com/mastotron/mastotron) - A different interface to mastodon, and other experiments in social media
 - [martianhi/mastodon.el](https://github.com/martianhi/mastodon.el) - Emacs client for Mastodon. moved to:
 - [mattn/go-mastodon](https://github.com/mattn/go-mastodon) - mastodon client for golang
+
+## maven 
+
+- [dheid/micropolis](https://github.com/dheid/micropolis) - Micropolis is the Open Source Release of the original SimCity source code. This is a Java version originally written by Jason Long and enhanced with modern features.
 
 ## mcp 
 
