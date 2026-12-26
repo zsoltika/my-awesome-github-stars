@@ -165,7 +165,6 @@
 - [malware](#malware)
 - [markdown](#markdown)
 - [mastodon](#mastodon)
-- [maven](#maven)
 - [mcp](#mcp)
 - [mcp-server](#mcp-server)
 - [microservices](#microservices)
@@ -1538,7 +1537,7 @@
 ## game 
 
 - [quasilyte/roboden-game](https://github.com/quasilyte/roboden-game) - An indirect control real-time strategy game about robot colonies
-- [dheid/micropolis](https://github.com/dheid/micropolis) - Micropolis is the Open Source Release of the original SimCity source code. This is a Java version originally written by Jason Long and enhanced with modern features.
+- [dheid/micropolis](https://github.com/dheid/micropolis) - Free, actively maintained city-building game for Windows, macOS and Linux. The Java version of Micropolis, the open source release of the 1989 classic, with a classic and a modern mode.
 - [leereilly/games](https://github.com/leereilly/games) - Archived — A list of games, add-ons, maps, etc. hosted on GitHub. Any genre. Any platform. Any engine.
 - [chrisheninger/matchimals.fun](https://github.com/chrisheninger/matchimals.fun) - 🦁 🃏 📱 An animal matching puzzle card game– built with turn-based game engine boardgame.io and React-Native + React-Native-Web
 - [andymeneely/squib](https://github.com/andymeneely/squib) - A Ruby DSL for prototyping card games.
@@ -2026,7 +2025,7 @@
 
 ## java 
 
-- [dheid/micropolis](https://github.com/dheid/micropolis) - Micropolis is the Open Source Release of the original SimCity source code. This is a Java version originally written by Jason Long and enhanced with modern features.
+- [dheid/micropolis](https://github.com/dheid/micropolis) - Free, actively maintained city-building game for Windows, macOS and Linux. The Java version of Micropolis, the open source release of the 1989 classic, with a classic and a modern mode.
 - [xberg-io/xberg](https://github.com/xberg-io/xberg) - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 - [mordechaim/Mosaic](https://github.com/mordechaim/Mosaic) - Play and solve Fill-A-Pix puzzles (called "Mosaic" here).
 - [Anuken/Mindustry](https://github.com/Anuken/Mindustry) - The automation tower defense RTS
@@ -2524,10 +2523,6 @@
 - [martianhi/mastodon.el](https://github.com/martianhi/mastodon.el) - Emacs client for Mastodon. moved to:
 - [mattn/go-mastodon](https://github.com/mattn/go-mastodon) - mastodon client for golang
 
-## maven 
-
-- [dheid/micropolis](https://github.com/dheid/micropolis) - Micropolis is the Open Source Release of the original SimCity source code. This is a Java version originally written by Jason Long and enhanced with modern features.
-
 ## mcp 
 
 - [asciimoo/nogon](https://github.com/asciimoo/nogon) - Your own search engine
@@ -2836,7 +2831,7 @@
 
 - [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) - Your Self-Hosted Knowledge Base
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games) - A list of open source games.
-- [dheid/micropolis](https://github.com/dheid/micropolis) - Micropolis is the Open Source Release of the original SimCity source code. This is a Java version originally written by Jason Long and enhanced with modern features.
+- [dheid/micropolis](https://github.com/dheid/micropolis) - Free, actively maintained city-building game for Windows, macOS and Linux. The Java version of Micropolis, the open source release of the 1989 classic, with a classic and a modern mode.
 - [tach-org/tach](https://github.com/tach-org/tach) - A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Installable via pip 🔧 Able to be adopted incrementally - ⚡ Implemented with no runtime impact ♾️ Interoper
 - [reflex-dev/reflex](https://github.com/reflex-dev/reflex) - 🕸️ Web apps in pure Python 🐍
 - [streetwriters/notesnook](https://github.com/streetwriters/notesnook) - A fully open source & end-to-end encrypted note taking alternative to Evernote.
